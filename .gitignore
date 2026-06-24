@@ -1,0 +1,48 @@
+# --- Segredos / credenciais (NUNCA versionar — P-10) ---
+*.pem
+*.key
+*.pfx
+*.p12
+.env
+.env.*
+!.env.example
+
+# --- Symlink local de agentes globais (quando usado) ---
+.agents/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# --- Go ---
+bin/
+*.test
+*.out
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Infra / tooling ---
+.terraform/
+*.tfstate
+*.tfstate.*
+.claude/scheduled_tasks.lock
